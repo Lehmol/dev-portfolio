@@ -1,0 +1,13 @@
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 30px;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    color: #3f3f3f;
+}
