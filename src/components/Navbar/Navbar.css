@@ -4,10 +4,25 @@
     align-items: center;
     width: calc(100% - 40px);
     max-width: 1200px;
-    height: auto;
+    height: 70px;
     margin: 20px auto;
     border-radius: 30px;
     padding: 10px 20px;
     background-color: #ffffff;
     color: #3f3f3f;
+    box-shadow: 0px 4px 17px 0px rgba(64,64,64,0.41);
+-webkit-box-shadow: 0px 4px 17px 0px rgba(64,64,64,0.41);
+-moz-box-shadow: 0px 4px 17px 0px rgba(64,64,64,0.41);
+}
+.left {
+    padding: 10px;
+    font-size: 12px;
+}
+.center {
+    display: flex;
+    gap: 20px;
+}
+.right {
+    display: flex;
+    gap: 20px;
 }
